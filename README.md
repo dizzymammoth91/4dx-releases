@@ -13,7 +13,7 @@ launch.
 
 That page always links the current installer, with the version and file size.
 You can also browse every version in the
-[Releases](https://github.com/dizzymammoth91/4dx-releases/releases) tab.
+[Releases](https://github.com/Brigantium-Technologies/4dx-releases/releases) tab.
 Windows 10/11, 64-bit only for now.
 
 > **About the "Source code (zip)" and "Source code (tar.gz)" assets.** GitHub
